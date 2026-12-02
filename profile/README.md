@@ -19,7 +19,7 @@ Privacy-first wallets for the Octra Network, built by **0xio Labs**.
 | 0xio DEX | Offline | [dex.0xio.xyz](https://dex.0xio.xyz) |
 | 0xio Oracle | Offline. OCT/USD from the wOCT/ETH Uniswap v4 pool and live ETH/USD | oracle.0xio.xyz |
 | Token lists | Tokens, NFT collections and name services, read by every client | [Token-lists](https://github.com/0xio-xyz/Token-lists) |
-| Telegram bot | Live, wallet monitoring | [@NullXio_bot](https://t.me/NullXio_bot) |
+| Telegram bot | Offline. Wallet monitoring | [@NullXio_bot](https://t.me/NullXio_bot) |
 
 ### Browser extension
 
@@ -180,7 +180,7 @@ flowchart TB
 | **0xio-indexer** | Chain indexer | Offline |
 | **0xio-rpc-proxy** | Caching RPC proxy, opt-in | Offline |
 | **0xio-push-server** | Push notifications | Offline |
-| **0xio-bot** | Telegram bot | Live |
+| **0xio-bot** | Telegram bot | Offline |
 
 ## Roadmap
 
