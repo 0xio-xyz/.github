@@ -12,12 +12,12 @@ Privacy-first wallets for the Octra Network, built by **0xio Labs**.
 |---------|--------|--------|
 | Browser extension | Live, v3.0.6 (Chrome Web Store; Firefox pending). Open source (MIT) | [0xio.xyz/install](https://0xio.xyz/install), source: [0xio-wallet](https://github.com/0xio-xyz/0xio-wallet) |
 | Desktop wallet | Live, v0.7.3 (macOS on Apple silicon and Intel, Windows; signed and notarized). Open source (MIT) | [0xio.xyz/install](https://0xio.xyz/install), source: [0xio-desktop-app](https://github.com/0xio-xyz/0xio-desktop-app) |
-| Phone apps | Native apps v2.0.0: Android on Google Play, iOS on TestFlight | [0xio.xyz/install](https://0xio.xyz/install) |
+| Phone apps | Native apps v2.0.0: Android on Google Play, iOS on App Store | [0xio.xyz/install](https://0xio.xyz/install) |
 | Developer SDK | `@0xio/sdk` v2.12.2 | [npm](https://www.npmjs.com/package/@0xio/sdk) |
 | PVAC SDK | `@0xio/pvac` v1.0.1 | [npm](https://www.npmjs.com/package/@0xio/pvac) |
-| 0xio Bridge | Offline for now. OCT and wOCT (Ethereum), any chain to OCT | [bridge.0xio.xyz](https://bridge.0xio.xyz) |
-| 0xio DEX | Offline for now | [dex.0xio.xyz](https://dex.0xio.xyz) |
-| 0xio Oracle | Live, OCT/USD from the wOCT/ETH Uniswap v4 pool and live ETH/USD | oracle.0xio.xyz |
+| 0xio Bridge | Offline. OCT and wOCT (Ethereum), any chain to OCT | [bridge.0xio.xyz](https://bridge.0xio.xyz) |
+| 0xio DEX | Offline | [dex.0xio.xyz](https://dex.0xio.xyz) |
+| 0xio Oracle | Offline. OCT/USD from the wOCT/ETH Uniswap v4 pool and live ETH/USD | oracle.0xio.xyz |
 | Token lists | Tokens, NFT collections and name services, read by every client | [Token-lists](https://github.com/0xio-xyz/Token-lists) |
 | Telegram bot | Live, wallet monitoring | [@NullXio_bot](https://t.me/NullXio_bot) |
 
@@ -161,7 +161,7 @@ flowchart TB
 |------------|------------|--------|
 | **0xio-wallet** | Browser extension, open source (MIT) | Live (3.0.6) |
 | **0xio-desktop-app** | Desktop wallet (Tauri + Rust), open source (MIT) | Live (0.7.3) |
-| **0xio-app-ios** | iPhone app (SwiftUI) | TestFlight (2.0.0) |
+| **0xio-app-ios** | iPhone app (SwiftUI) | App Store (2.0.0) |
 | **0xio-app-android** | Android app (Kotlin, Compose) | Google Play (2.0.0) |
 | **0xio-app** | Previous phone app (React Native), replaced by the native apps | Kept for older Android devices (1.3.3) |
 | **0xio-sdk** | `@0xio/sdk` | Public, on npm (2.12.2) |
@@ -172,14 +172,14 @@ flowchart TB
 | **documentation** | Docs site | Public, live at docs.0xio.xyz |
 | **Recovery-tools** | Recover an Octra address and key from a recovery phrase | Public |
 | **0xio-eco-one** | Website, install page and desktop update feed | Live at 0xio.xyz |
-| **dev-portal** | Developer accounts and API keys | Live |
-| **0xio-bridge** | OCT and wOCT bridge | Offline for now |
-| **0xio-dex** | Exchange | Offline for now |
+| **dev-portal** | Developer accounts and API keys | Offline |
+| **0xio-bridge** | OCT and wOCT bridge | Offline |
+| **0xio-dex** | Exchange | Offline |
 | **0xio-solver** | Swap solver for the earlier cross-chain DEX | Offline |
-| **0xio-oracle** | Price oracle and EVM history (Rust) | Live |
-| **0xio-indexer** | Chain indexer | Live |
-| **0xio-rpc-proxy** | Caching RPC proxy, opt-in | Live |
-| **0xio-push-server** | Push notifications | Live |
+| **0xio-oracle** | Price oracle and EVM history (Rust) | Offline |
+| **0xio-indexer** | Chain indexer | Offline |
+| **0xio-rpc-proxy** | Caching RPC proxy, opt-in | Offline |
+| **0xio-push-server** | Push notifications | Offline |
 | **0xio-bot** | Telegram bot | Live |
 
 ## Roadmap
@@ -189,7 +189,7 @@ Shipped:
 - Browser extension on the Chrome Web Store with full FHE privacy and an EVM wallet
 - Bridge inside the extension (OCT and wOCT, any chain to OCT)
 - Desktop wallet for macOS and Windows with native proofs and signed updates
-- Native Android app on Google Play and native iOS app on TestFlight
+- Native Android app on Google Play and native iOS app on App Store
 - Browser extension and desktop wallet open source under MIT
 - `@0xio/sdk` and `@0xio/pvac` on npm
 - One install page for every client at 0xio.xyz/install
@@ -197,7 +197,6 @@ Shipped:
 
 Next:
 
-- Native iOS app on the App Store
 - Extension on Mozilla Add-ons (pending)
 - Bridge and DEX sites back online
 - Octra names on mainnet when the name service launches there
@@ -230,3 +229,5 @@ The **legacy 0xio extension** ([Legacy](https://github.com/0xio-xyz/Legacy)) rem
 ---
 
 **0xio** is developed and maintained by **0xio Labs**. It is built for the **Octra Network**, but 0xio Labs is an independent company and is not affiliated with Octra Labs. This software is provided "as is", without warranty of any kind. You are responsible for the security of your recovery phrases and private keys.
+
+**[0xio X](https://x.0xio.xyz)** is a different product by 0xio Labs. It is not part of the Octra ecosystem, and nothing on this page applies to it.
